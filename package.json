@@ -1,0 +1,27 @@
+{
+  "name": "korean-coach-project",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "A simple ai speech tool prototype to practice conversational korean while also trying out AWS services in the process.",
+  "dependencies": {
+    "aws-sdk": "^2.1692.0",
+    "axios": "^1.12.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meyli1/korean-study-coach.git"
+  },
+  "bugs": {
+    "url": "https://github.com/meyli1/korean-study-coach/issues"
+  },
+  "homepage": "https://github.com/meyli1/korean-study-coach#readme"
+}
